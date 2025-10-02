@@ -1,0 +1,136 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+body {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background: linear-gradient(to right, #f5c2f5, #d8bdf4);
+  scroll-behavior: smooth;
+  padding: 50px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h2 {
+  color: #2d0e47;
+  font-size: 48px;
+}
+.web {
+  background: linear-gradient(to right, #9b5de5, #f15bb5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  letter-spacing: 2px;
+  /* display: inline-block; */
+}
+p {
+  color: #2a2231;
+  font-size: 24px;
+  margin-top: 70px;
+}
+.home-stg {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.tgt-stg {
+  margin-top: 120px;
+  text-align: center;
+}
+
+img {
+  margin-top: 57px;
+  width: 300px;
+  height: 300px;
+}
+.target {
+  margin-top: 57px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 90px;
+  margin-bottom: 100px;
+  flex-wrap: wrap;
+}
+.txt {
+  margin-top: 57px;
+  width: 70%;
+}
+
+.goals {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.vision {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.change {
+  background: linear-gradient(to right, #9b5de5, #f15bb5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  /* display: inline-block; */
+  font-size: 26px;
+  padding: 2px;
+}
+
+.srcs {
+  margin-top: 100px;
+  text-align: center;
+}
+
+.resources {
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none;
+  background-color: #ce5de5;
+  border: solid 1px #ad0da5;
+  padding: 10px 25px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 12px;
+  color: #ffffff;
+  transition: 1s;
+  cursor: pointer;
+}
+
+.resources {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+.resources a {
+  text-decoration: none;
+  background-color: #ce5de5;
+  border: solid 1px #ad0da5;
+  padding: 10px 25px;
+  font-size: 18px;
+  border-radius: 12px;
+  color: #ffffff;
+  transition: 0.5s;
+}
+.resources a:hover {
+  background-color: #ad0da5;
+  transform: scale(1.05);
+}
